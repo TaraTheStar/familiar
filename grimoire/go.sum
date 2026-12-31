@@ -1,5 +1,5 @@
-github.com/TaraTheStar/azoth v1.2.0 h1:jv6u9CN/PQpGMNqcUdXiuWz9emF2z+9TDvw0k4iNiKs=
-github.com/TaraTheStar/azoth v1.2.0/go.mod h1:KhlOKI/1aZmQ0gt5so9tjgSkMI60JXxlG4mCpSBHR8w=
+github.com/TaraTheStar/azoth v1.3.0 h1:LmBhZiKP/pBCfROAaDSYuUYo19vzjd0m8VGLpovW7jg=
+github.com/TaraTheStar/azoth v1.3.0/go.mod h1:crc/MgjK1hHvpZFHnqRHS1QyuactziNW5Le6mvyp2bc=
 github.com/coder/websocket v1.8.17 h1:nA5x7JVYEZI8GU0EG97skw9fhLA7pmsODOSM8En1JdU=
 github.com/coder/websocket v1.8.17/go.mod h1:slZlZ2RCpBuY7SoXP2ua+STdhFHqyi8S9HbNrP06H18=
 github.com/golang-jwt/jwt/v5 v5.3.1 h1:kYf81DTWFe7t+1VvL7eS+jKFVWaUnK9cB1qbwn63YCY=
