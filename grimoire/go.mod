@@ -19,4 +19,4 @@ require (
 	golang.org/x/time v0.16.0 // indirect
 )
 
-require github.com/TaraTheStar/azoth v1.2.0
+require github.com/TaraTheStar/azoth v1.3.0
